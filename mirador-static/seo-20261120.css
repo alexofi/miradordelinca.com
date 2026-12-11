@@ -1,0 +1,18 @@
+
+.mi-site .hero{max-height:none;min-height:560px}
+.mi-site .hero-content{padding-block:64px 78px}
+.mi-site h1{font-size:clamp(42px,5.2vw,70px)}
+.mi-site .eyebrow{font-size:.875rem;letter-spacing:.12em}
+.mi-site p,.mi-site .service p,.mi-site .room-body p,.mi-site .hospitality-copy>p,.mi-site .hero p,.mi-site .intro p,.mi-site .section-head p{font-size:1rem}
+.mi-site #mi-nav{gap:20px}.mi-site #mi-nav a,.mi-site .button,.mi-site .text-link{font-size:.875rem}
+.mi-site .mi-seo-section{padding-block:48px;border-top:1px solid var(--line)}
+.mi-site .mi-seo-section h2{max-width:900px;margin-bottom:22px;font-size:clamp(30px,3.6vw,44px)}
+.mi-site .mi-seo-section p{max-width:860px;margin-bottom:18px;color:var(--muted)}
+.mi-site p>a,.mi-site .mi-seo-related a{text-decoration:underline;text-underline-offset:4px}
+.mi-site .mi-seo-related{display:block!important;padding-block:38px 54px;border-top:1px solid var(--line)}
+.mi-site .mi-seo-related h2{font-size:clamp(27px,3vw,36px);margin-bottom:22px}
+.mi-site .mi-seo-related ul{display:flex;flex-wrap:wrap;gap:14px 28px;padding:0;margin:0;list-style:none}
+.mi-site .mi-seo-related li{max-width:100%;font-size:1rem}
+.mi-site .room-body p{min-height:0}.mi-site .room-bottom{flex-wrap:wrap}
+@media(min-width:981px) and (max-width:1180px){.mi-site #mi-nav{gap:12px}.mi-site #mi-nav a{font-size:.8125rem}.mi-site #mi-nav .button{padding-inline:12px}.mi-site .header-row{gap:14px}.mi-site .brand b{font-size:22px}}
+@media(max-width:700px){.mi-site .hero-content{padding-block:52px 68px}.mi-site .hero{min-height:600px}.mi-site .hero-caption{font-size:.75rem;max-width:82%}.mi-site .mi-seo-section{padding-block:32px}.mi-site .mi-seo-related ul{display:grid;gap:15px}.mi-site .page-intro h1{font-size:42px}.mi-site .eyebrow{font-size:.8125rem}.mi-site .hero-actions{gap:22px}}
